@@ -1,0 +1,20 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Secrets and local configuration
+.env
+*.pem
+*.key
+
+# Temporary files
+.DS_Store
+Thumbs.db
+~$*
