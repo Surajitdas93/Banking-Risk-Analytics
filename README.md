@@ -1,86 +1,195 @@
-# Banking-Risk-Analytics
-Banking Risk Analytics using Python, MySQL and Power BI
+# Banking Risk Analytics
+
+### End-to-End Data Analytics Project Using Python, MySQL & Power BI
 
 ## Project Overview
 
-Banking Risk Analytics is an end-to-end data analytics project developed using Python, MySQL, and Power BI.
+Banking Risk Analytics is a data analytics project developed using Python, MySQL, and Microsoft Power BI.
 
-The project analyses customer profiles, credit scores, loan portfolios, repayment performance, loan defaults, and transaction activities to identify potential banking risks and support data-driven decision-making.
+The project focuses on analysing customer data, credit scores, loans, repayments, defaults, and transactions. The main goal is to identify possible banking risks and help make better business decisions.
 
-**Note:** This project uses synthetic data created for educational and portfolio purposes. It does not contain actual customer or banking records.
+This project covers data cleaning, data analysis, database management, SQL queries, data modelling, DAX calculations, and dashboard development.
+
+**Note:** This project uses sample (synthetic) data for learning and portfolio purposes. It does not contain real customer or banking data.
+
+---
+
+## Project Objectives
+
+- Analyse customer data and identify credit risks.
+- Understand loan performance and outstanding balances.
+- Analyse loan defaults and repayment records.
+- Identify high-value transactions that may need further checking.
+- Create interactive Power BI dashboards.
+- Generate useful business insights from the data.
+
+---
 
 ## Tools & Technologies
 
-- **Python:** Pandas, NumPy, Matplotlib, Seaborn
-- **Database:** MySQL
-- **Data Visualization:** Microsoft Power BI
-- **Data Transformation:** Power Query
-- **Data Modelling & Calculations:** DAX
-- **Version Control:** GitHub
+| Tool | Purpose |
+|---|---|
+| Python | Data cleaning and analysis |
+| Pandas & NumPy | Data handling and transformation |
+| Matplotlib & Seaborn | Data visualisation |
+| MySQL | Database management and SQL analysis |
+| Microsoft Power BI | Dashboard development |
+| Power Query | Data cleaning and transformation |
+| DAX | Measures and calculations |
+| GitHub | Project storage and documentation |
+
+---
 
 ## Dataset Description
 
-The project contains five datasets:
+This project contains five datasets:
 
 | Dataset | Records | Description |
 |---|---:|---|
-| customers.csv | 3,000 | Customer demographic and account information |
-| credit_score.csv | 3,000 | Credit scores and credit history |
-| loans.csv | 4,200 | Loan applications and portfolio details |
+| customers.csv | 3,000 | Customer information |
+| credit_score.csv | 3,000 | Customer credit score details |
+| loans.csv | 4,200 | Loan information |
 | transactions.csv | 30,000 | Customer transaction records |
 | loan_payments.csv | 25,200 | Loan repayment records |
+| **Total** | **65,400** | **Total records** |
 
-**Total Records: 65,400**
+---
+
+## Business Problems
+
+This project aims to answer the following business questions:
+
+1. **Customer Risk:** Which customers belong to Low, Medium, and High-risk categories?
+2. **Loan Default:** Which loan categories have more default cases?
+3. **Loan Portfolio:** What is the total loan amount and outstanding balance?
+4. **Repayment Analysis:** How much loan amount has been paid, and how much is still due?
+5. **Transaction Monitoring:** Which high-value transactions need further checking?
+6. **Overall Banking Risk:** How can banks monitor customer, loan, repayment, and transaction risks in one dashboard?
+
+---
 
 ## Project Workflow
 
-1. Data exploration and inspection using Python.
-2. Data cleaning and preprocessing.
-3. Database creation and data import using MySQL.
-4. SQL queries for business analysis.
-5. Data modelling and transformation using Power BI.
-6. DAX measures and calculated columns.
-7. Interactive dashboard development.
-8. Business insights and risk analysis.
+1. Explore the datasets using Python.
+2. Clean and prepare the data using Pandas.
+3. Create a database and import data into MySQL.
+4. Write SQL queries to analyse the data.
+5. Clean and transform data using Power Query.
+6. Create relationships between tables in Power BI.
+7. Create DAX measures and calculated columns.
+8. Build interactive Power BI dashboards.
+9. Analyse the results and identify business insights.
+10. Upload the project files to GitHub.
+
+---
 
 ## Power BI Dashboard Pages
 
+The Power BI report contains six dashboard pages.
+
 ### 1. Executive Risk Overview
-- Total customers and loans.
-- Total loan amount and outstanding balance.
+
+- Total customers.
+- Total loans.
+- Total loan amount.
+- Outstanding loan balance.
 - Loan default rate.
-- Monthly loan portfolio trends.
+- Monthly loan trends.
 
 ### 2. Customer Risk Analysis
-- Customer risk segmentation.
-- Credit score distribution.
-- Debt-to-income analysis.
-- Customer demographic analysis.
+
+- Customer risk categories.
+- Credit score analysis.
+- Debt-to-Income (DTI) analysis.
+- Customer information.
+- High-risk customer analysis.
 
 ### 3. Loan Portfolio Analysis
+
 - Loan distribution by category.
 - Loan status analysis.
-- Loan amount and outstanding balance.
-- Average interest rate analysis.
+- Loan amount analysis.
+- Outstanding loan balance.
+- Average interest rate.
 
 ### 4. Default & Repayment Analysis
-- Payment status distribution.
-- Due amount versus paid amount.
+
+- Payment status.
+- Total paid amount.
+- Total due amount.
 - Repayment performance.
-- Overdue payment monitoring.
+- Overdue payment analysis.
+- Loan default analysis.
 
 ### 5. Transaction & Fraud Risk Analysis
-- Transaction status analysis.
+
+- Transaction status.
 - Transaction channel analysis.
-- Transaction amount distribution.
-- Rule-based suspicious transaction indicators.
+- Transaction amount analysis.
+- High-value transaction monitoring.
+- Suspicious transaction indicators.
 
 ### 6. Overall Banking Risk Dashboard
-- Overall customer and loan risk overview.
-- Portfolio default indicators.
+
+- Customer risk overview.
+- Loan portfolio overview.
+- Loan default indicators.
 - Repayment performance.
-- Transaction monitoring.
-- Management-level insights.
+- Transaction risk monitoring.
+- Overall banking risk summary.
+
+---
+
+## Key Business Insights
+
+The project helps analyse the following areas:
+
+1. **Customer Risk:** Understand how customers are divided into Low, Medium, and High-risk categories.
+2. **Credit Risk:** Understand the relationship between credit scores, DTI ratios, and previous defaults.
+3. **Loan Analysis:** Identify loan categories, outstanding balances, and default patterns.
+4. **Repayment Analysis:** Understand paid amounts, due amounts, and overdue payments.
+5. **Transaction Analysis:** Identify high-value transactions that need further checking.
+6. **Overall Risk:** Monitor customer, loan, repayment, and transaction risks in one dashboard.
+
+*Note: These are the main analysis areas of the project. Actual business findings with numbers and percentages will be added after checking the final dashboard results.*
+
+---
+
+## Key Analysis Areas
+
+- Customer risk analysis.
+- Credit score analysis.
+- DTI ratio analysis.
+- Loan portfolio analysis.
+- Loan default analysis.
+- Repayment and overdue payment analysis.
+- Transaction analysis.
+- Suspicious transaction monitoring.
+- Overall banking risk reporting.
+
+---
+
+## Risk Calculation Rules
+
+Customer risk categories are created using the following rules:
+
+- **High Risk:** Credit Score below 580 OR DTI ratio of 0.60 or above OR previous default flag = 1.
+- **Medium Risk:** Credit Score below 670 OR DTI ratio of 0.40 or above, if the customer does not meet the High Risk conditions.
+- **Low Risk:** Customers who do not meet the High or Medium Risk conditions.
+
+**Transaction Monitoring:**
+
+- Transactions of ₹100,000 or above are flagged for further checking.
+- A flagged transaction does not mean that fraud has actually happened.
+
+**Other Notes:**
+
+- The repayment dataset contains six sample instalments per loan, not the complete loan repayment history.
+- These rules are used only for learning and project demonstration.
+- They are not official banking rules or standards.
+- The project should not be used for real loan approval or fraud decisions.
+
+---
 
 ## Repository Structure
 
@@ -94,39 +203,48 @@ Banking-Risk-Analytics/
 │   ├── transactions.csv
 │   └── loan_payments.csv
 │
-├── Python/
+├── Python scripts/
 │   └── Python notebooks and scripts
 │
-├── SQL/
+├── SQL queries and scripts/
 │   └── MySQL scripts and analysis queries
 │
-├── PowerBI/
+├── Power BI Dashboard/
 │   └── Banking_Risk_Analytics_Dashboard.pbix
 │
-├── Screenshots/
-│   └── Power BI dashboard screenshots
+├── Screenshots Of Dashboard/
+│   └── Six Power BI dashboard screenshots
 │
+├── .gitignore
 └── README.md
 ```
 
-## Key Business Analysis Areas
+---
 
-- Customer credit risk identification.
-- Loan default and portfolio analysis.
-- Repayment and overdue payment monitoring.
-- Transaction channel and status analysis.
-- Rule-based suspicious transaction monitoring.
+## Project Deliverables
 
-## Important Methodology Notes
+- Python scripts for data cleaning and analysis.
+- MySQL database and SQL queries.
+- Power BI dashboard with six pages.
+- Dashboard screenshots.
+- Project documentation.
 
-- Customer risk categories are based on demonstration rules using credit score, debt-to-income ratio, and previous default history. They are not official banking underwriting standards.
-- Suspicious transactions are identified using a simple transaction-amount threshold. A flagged transaction does not confirm fraud.
-- The repayment dataset contains six sampled instalments per loan, not a complete lifetime repayment schedule.
-- Findings are intended for analytical demonstration, not actual credit or fraud decisions.
+---
 
-## Project Objective
+## Skills Demonstrated
 
-The objective is to demonstrate practical skills in data analysis, SQL querying, data modelling, DAX calculations, dashboard development, and business reporting through an end-to-end banking analytics project.
+- Python and Pandas.
+- Data cleaning and data analysis.
+- Exploratory Data Analysis (EDA).
+- MySQL and SQL queries.
+- Power Query and data transformation.
+- Power BI data modelling.
+- DAX measures and calculations.
+- KPI development.
+- Interactive dashboard creation.
+- Business analysis and reporting.
+
+---
 
 ## Author
 
@@ -134,4 +252,12 @@ The objective is to demonstrate practical skills in data analysis, SQL querying,
 
 Data Analytics | MIS Reporting | Power BI | SQL | Advanced Excel
 
-LinkedIn: [My LinkedIn Profile](https://linkedin.com/in/surajit93)
+Location: Kalyani, Nadia, West Bengal, India
+
+LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/surajit93/)
+
+GitHub: [Banking Risk Analytics Repository](https://github.com/Surajitdas93/Banking-Risk-Analytics)
+
+---
+
+*This project was created for learning, practical experience, and portfolio development.*
